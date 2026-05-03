@@ -1,0 +1,28 @@
+{
+  "project": "Demo Body Controller",
+  "version": "1.0.0",
+  "signals": {
+    "Speed": {
+      "category": "safety_critical",
+      "tolerance_percent": 2,
+      "must_be_monotonic": true,
+      "default_value": 0
+    },
+    "Temperature": {
+      "category": "comfort",
+      "tolerance_percent": 5,
+      "must_be_monotonic": false,
+      "default_value": 20
+    },
+    "Status": {
+      "category": "diagnostic",
+      "valid_states": ["Off", "On", "Error"],
+      "default_value": "Off"
+    }
+  },
+  "tests": {
+    "required_coverage": 99.0,
+    "max_execution_time_ms": 5000,
+    "retry_count": 3
+  }
+}

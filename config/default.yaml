@@ -1,0 +1,33 @@
+project_name: "CAN Auto Test Demo"
+dbc_path: "data/sample.dbc"
+ldf_path: null
+requirements_path: "data/sample_requirements.json"
+output_dir: "output"
+
+test_execution:
+  default_timeout_ms: 5000
+  max_retry: 3
+  parallel_workers: 4
+
+test_generation:
+  boundary_enabled: true
+  exception_enabled: true
+  fault_injection_enabled: true
+  robustness_enabled: true
+  combinatorial_enabled: false
+  max_combinatorial_signals: 3
+
+feedback:
+  max_iterations: 3
+  failure_threshold: 2
+  optimize_coverage_target: 99.0
+
+logging:
+  level: INFO
+  format: json
+
+executor:
+  type: mock
+  tsmaster_dll: null
+  vector_channel: 0
+  vector_baudrate: 500000
